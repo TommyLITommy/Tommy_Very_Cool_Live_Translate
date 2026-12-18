@@ -1,0 +1,8 @@
+soundcard>=0.4.6
+numpy>=1.26
+faster-whisper>=1.1.0
+webrtcvad-wheels>=2.0.14
+openai>=1.0.0
+python-dotenv>=1.0.0
+sherpa-onnx>=2.0.4
+psutil>=5.9
